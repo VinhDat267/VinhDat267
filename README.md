@@ -31,13 +31,13 @@
   <a href="https://github.com/VinhDat267?tab=followers">
     <img src="https://img.shields.io/github/followers/VinhDat267?label=Followers&style=flat-square&color=3fb950&labelColor=161b22&logo=github" alt="GitHub Followers" />
   </a>
+  <a href="mailto:datvinh548@gmail.com">
+    <img src="https://img.shields.io/badge/Email-datvinh548%40gmail.com-EA4335?style=flat-square&logo=gmail&labelColor=161b22" alt="Email datvinh548@gmail.com" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=VinhDat267&style=flat-square&color=238636&label=PROFILE+VIEWS" alt="Profile Views" />
   <!-- Optional personal links — uncomment and fill in whenever ready:
   <a href="https://www.linkedin.com/in/YOUR_HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&labelColor=161b22" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=flat-square&logo=gmail&labelColor=161b22" alt="Email" />
   </a>
   -->
 </p>
